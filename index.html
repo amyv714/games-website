@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +15,12 @@
 
         .screenshots img {
             width: 450px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .architecture img {
+            width: 1000px;
             max-width: 100%;
             height: auto;
         }
@@ -46,6 +53,36 @@
         <img src="level2.3.png" alt="Gameplay screenshot 4">
         <img src="level3.png" alt="Gameplay screenshot 5">
     </div>
+
+    <section id="architecture" class="architecture">
+        <h2>Engine Architecture</h2>
+
+        <img src="arch.png" alt="Escape Room Engine Architecture Diagram">
+
+        <h3>Diagram Coloring</h3>
+
+        <p>
+            <strong>White blocks</strong> are the entry and coordination such as the main.d, app.d, and editor.d.
+        </p>
+
+        <p>
+            <strong>Teal blocks</strong> are the engine modules with any respective submodules part of those packages/are managed by the overarching module.
+        </p>
+
+        <p>
+            The <strong>purple block</strong> is the data files (Library).
+        </p>
+
+        <h3>About the Architecture</h3>
+
+        <p>
+            For our architecture, we based it off of a data-driven architecture where we are directly parsing JSON files that will allow us to create rooms with objects placed inside and the order of rooms. Each object has a type such as password, slider, decor, etc. and a set of parameters that accompany the type of object. The engine uses a Puzzle Manager which separates the different object types into physics, automatic, or input groups and gives them respective rules. The Graphic Manager draws objects based on this data. Our editor writes the JSON files that the game will read which enables customization for new rooms or puzzles without changing the code*.
+        </p>
+
+        <p>
+            <em>*That being said, there are a fixed amount of object types, and new types will cause code changes.</em>
+        </p>
+    </section>
 
     <h2>Source Code</h2>
     <a href="https://github.com/Fall26BuildingGameEngines/finalproject-chloedejoy">
