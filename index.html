@@ -2,8 +2,24 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escape Room Engine</title>
+
+    <style>
+        .screenshots {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .screenshots img {
+            width: 450px;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
 </head>
+
 <body>
     <h1>Escape Room Engine</h1>
     <p>CPSC 4791: Building Game Engines, Fall 2026</p>
@@ -19,36 +35,37 @@
     <h2>30-second progress video</h2>
     <a href="https://youtu.be/72u8S3QFlIk" target="_blank" rel="noopener noreferrer">
         Watch our progress video on YouTube
-    </a
+    </a>
 
     <h2>Gameplay Screenshots</h2>
-    
-        <img src="level1.png" alt="Level 1" width="600">
-        <img src="level2.png" alt="Level 2" width="600">
-        <img src="level2.2.png" alt="Level 2 Puzzle" width="600">
-        <img src="level2.3.png" alt="Level 2 Puzzle" width="600">
-        <img src="level3.png" alt="Level 3" width="600">
+
+    <div class="screenshots">
+        <img src="level1.png" alt="Gameplay screenshot 1">
+        <img src="level2.png" alt="Gameplay screenshot 2">
+        <img src="level2.2.png" alt="Gameplay screenshot 3">
+        <img src="level2.3.png" alt="Gameplay screenshot 4">
+        <img src="level3.png" alt="Gameplay screenshot 5">
+    </div>
 
     <h2>Source Code</h2>
     <a href="https://github.com/Fall26BuildingGameEngines/finalproject-chloedejoy">
         GitHub Repository
     </a>
 
-<section id="postmortem">
-    <h2>Postmortem</h2>
+    <section id="postmortem">
+        <h2>Postmortem</h2>
 
-    <p>
-        We all really enjoyed working on this project. When we first had the idea, we wanted to work on a virtual escape room game engine because we had all enjoyed escape rooms and had not seen any game engines, or even games, like this. We wanted to have users be able to create rooms and puzzles without having to understand or edit any of the code. It was very exciting to see how the different systems we built throughout the project came together and seeing how we could use the same architecture to create completely different games. One of the challenges we faced was working on different parts of the project at the same time. Especially, because we wanted to maintain a consistent style and ensure that the components would work well together. So, we had consistent conversations in a text thread and made sure to plan out our project and architecture as much as we could before beginning. We also had a google doc that had our vision for what the art/style of the game would be. We also had to consider how different puzzles and objects would work together which reinforced how important creating reusable components is when designing a game engine.
-    </p>
+        <p>
+            We all really enjoyed working on this project. When we first had the idea, we wanted to work on a virtual escape room game engine because we had all enjoyed escape rooms and had not seen any game engines, or even games, like this. We wanted to have users be able to create rooms and puzzles without having to understand or edit any of the code. It was very exciting to see how the different systems we built throughout the project came together and seeing how we could use the same architecture to create completely different games. One of the challenges we faced was working on different parts of the project at the same time. Especially, because we wanted to maintain a consistent style and ensure that the components would work well together. So, we had consistent conversations in a text thread and made sure to plan out our project and architecture as much as we could before beginning. We also had a google doc that had our vision for what the art/style of the game would be. We also had to consider how different puzzles and objects would work together which reinforced how important creating reusable components is when designing a game engine.
+        </p>
 
-    <p>
-        In the future, it would be nice to add a timer feature to the games. This would make it more competitive and we could have a leaderboard so that users can compete with their friends in the games they make. A leaderboard feature would take a lot more time because we would want it to be able to be edited and viewed from different user’s accounts. It would also mean we would need a database or some information storage for users and their times. We would also have liked to spend more time on more art and room styles. We could also have added music which could make the games more intense and have the music speed up as time runs out. We also think it would be cool to add even more puzzles and sprite sheets. It would be neat if users could try out different sprites and choose a character in the home page.
-    </p>
+        <p>
+            In the future, it would be nice to add a timer feature to the games. This would make it more competitive and we could have a leaderboard so that users can compete with their friends in the games they make. A leaderboard feature would take a lot more time because we would want it to be able to be edited and viewed from different user’s accounts. It would also mean we would need a database or some information storage for users and their times. We would also have liked to spend more time on more art and room styles. We could also have added music which could make the games more intense and have the music speed up as time runs out. We also think it would be cool to add even more puzzles and sprite sheets. It would be neat if users could try out different sprites and choose a character in the home page.
+        </p>
 
-    <p>
-        Another idea we have is making the rooms feel more connected. This would mean that instead of a loading screen when a level is beat, it could truly look like the user is moving room to room as they unlock doors. It could also be cool to have a randomize button, so that users could play unlimited escape rooms. Overall, this project has been a very great experience that we all learned a lot from and had a lot of fun working on. We hope you all enjoy playing No Way Out! Best of luck escaping!
-    </p>
-</section>
-</section>
+        <p>
+            Another idea we have is making the rooms feel more connected. This would mean that instead of a loading screen when a level is beat, it could truly look like the user is moving room to room as they unlock doors. It could also be cool to have a randomize button, so that users could play unlimited escape rooms. Overall, this project has been a very great experience that we all learned a lot from and had a lot of fun working on. We hope you all enjoy playing No Way Out! Best of luck escaping!
+        </p>
+    </section>
 </body>
 </html>
